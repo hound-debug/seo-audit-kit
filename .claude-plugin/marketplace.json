@@ -1,0 +1,7 @@
+{
+  "name": "seo-audit-kit",
+  "owner": {"name": "hound-debug"},
+  "plugins": [
+    {"name": "seo-audit-kit", "source": "./", "description": "한국어 SEO·GEO 전체 점검 (스킬 1 + 에이전트 4)", "version": "1.0.0"}
+  ]
+}
